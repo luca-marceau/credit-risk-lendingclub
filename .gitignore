@@ -1,0 +1,34 @@
+# Data (never redistributed)
+data/
+*.parquet
+*.csv
+*.csv.gz
+*.duckdb
+*.duckdb.wal
+
+# Secrets
+kaggle.json
+.env
+.env.*
+
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Models / heavy artifacts
+*.pkl
+*.joblib
+*.lgb
+*.txt.model
+models/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
