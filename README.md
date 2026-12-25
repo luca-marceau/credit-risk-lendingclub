@@ -49,7 +49,7 @@ Scope: US consumer loans, 2007-2018. The model is built on **accepted** loans on
 | [10 A/B test design](notebooks/10_ab_test_design.ipynb) | How do we prove it? | Design, sample size, early indicator, simulation (flagged as such). |
 | [11 Monitoring and fairness](notebooks/11_monitoring_and_fairness.ipynb) | Does it keep working, and for whom? | PSI/CSI, early-default drift, state-level acceptance and calibration. |
 
-The project also has a [model card](docs/model_card.md), [interview notes](docs/interview_notes.md) for each part, [18 SQL drills](docs/sql_interview_drills.md) with [solutions](docs/sql_interview_solutions.md) (each solution is run by a test), and a [data dictionary](docs/data_dictionary.md).
+The project also has a [model card](docs/model_card.md) and a [data dictionary](docs/data_dictionary.md).
 
 ## Main results
 
@@ -110,7 +110,7 @@ data/processed/     Parquet files, predictions, models (not tracked)
 notebooks/          00 to 11, one business question each, SQL written inside the notebooks
 src/credit_risk/    ingestion, leakage classification, features, splits, scorecard, evaluation
 tests/              unique keys, impossible values, leakage, temporal split, scorecard, metrics, SQL solutions
-docs/               model card, interview notes, SQL drills and solutions, data dictionary
+docs/               model card, data dictionary
 reports/figures/    the figures used in the notebooks and this README
 ```
 

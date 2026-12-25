@@ -1,4 +1,4 @@
-"""Every query of docs/sql_interview_solutions.md must run on the project tables."""
+"""Every query of docs/private/sql_interview_solutions.md must run on the project tables."""
 import re
 
 import pytest
@@ -6,11 +6,13 @@ import pytest
 from credit_risk.db import ROOT, connect
 from credit_risk.features import FEATURES_PQ, register_views
 
-SOLUTIONS = ROOT / "docs" / "sql_interview_solutions.md"
+SOLUTIONS = ROOT / "docs" / "private" / "sql_interview_solutions.md"
 pytestmark = pytest.mark.skipif(not (FEATURES_PQ.exists() and SOLUTIONS.exists()), reason="needs `make features` and the solutions file")
 
 
 def _queries():
+    if not SOLUTIONS.exists():
+        return []
     text = SOLUTIONS.read_text()
     return re.findall(r"### (Q\d+)[^\n]*\n.*?```sql\n(.*?)```", text, flags=re.S)
 
