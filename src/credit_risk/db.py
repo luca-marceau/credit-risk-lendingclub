@@ -15,4 +15,7 @@ def connect(memory_limit: str = "6GB") -> duckdb.DuckDBPyConnection:
     con = duckdb.connect()
     con.execute(f"SET memory_limit='{memory_limit}'")
     con.execute(f"SET temp_directory='{TMP}'")
+    # relative paths in SQL ('data/processed/...') resolve from the repo root,
+    # whatever the working directory (notebooks run from notebooks/)
+    con.execute(f"SET file_search_path='{ROOT}'")
     return con

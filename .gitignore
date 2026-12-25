@@ -32,3 +32,6 @@ models/
 .DS_Store
 .idea/
 .vscode/
+
+# Personal notes (kept locally)
+docs/private/
